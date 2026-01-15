@@ -1,5 +1,16 @@
 cars = ['bmw', 'audi', 'toyota', 'subaru']
 print(cars)
 
-cars.reverse()
-print(cars)
+#cars.sort()
+#cars.sort(reverse=True)
+#cars.reverse()
+#print(cars)
+
+#print("Here is the original list:")
+#print(cars)
+#print("\nHere is the sorted list:")
+#print(sorted(cars))
+#print("\nHere is the original list again:")
+#print(cars)
+
+print(len(cars))
